@@ -69,5 +69,6 @@
 [difftool]
 	prompt = false
 [safe]
-	directory = /storage/emulated/0/©️V©️L/cv
-	directory = /storage/emulated/0/©️V©️L/cl_ac_gen
+	directory = ~/storage/external-1/©️V©️L/cv
+	directory = ~/storage/external-1/©️V©️L/cl_in_gen
+	directory = ~/storage/external-1/©️V©️L/cl_ac_gen

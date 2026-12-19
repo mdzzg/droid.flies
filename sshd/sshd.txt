@@ -1,3 +1,24 @@
+====================================================================================================
+
+If you plan to use the 'ssh-agent'
+it is recommended to run it as a service.
+Run 'pkg i termux-services'
+to install the ('runit') service manager
+
+You can enable the ssh-agent service
+using 'sv-enable ssh-agent'
+You can also enable sshd to autostart
+using 'sv-enable sshd'
+sv-disable sshd
+sv status sshd
+sv restart sshd
+
+====================================================================================================
+
+sv up sshd		(this works on J3, and sv-enable sshd does't)
+sv down sshd
+sv status sshd
+
 pkg i termux-services -y (sv-enable)
 pkg i termux-auth -y (passwd)
 pkg i openssh openssl openssh-sftp-server -y
@@ -10,9 +31,6 @@ pkill sshd
 sv-enable sshd → correct long-term solution - survives restarts (within Termux)
 sv-disable sshd
 sv status sshd
-
-sv up sshd
-sv down sshd
 
 termux-wake-lock
 termux-wake-unlock

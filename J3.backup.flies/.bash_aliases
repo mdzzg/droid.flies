@@ -58,7 +58,7 @@ alias list_pkgs="pkg list-i 2>/dev/null | sed -n 's,/.*,,p'|egrep -nv '^(python|
 alias list_full='compgen -c|sort -u|nl|most'
 alias list_descriptive='whatis `compgen -c`|sort -u|nl|most'
 alias clean='apt autoremove&&pkg cl'
-alias u2c='pkg up -y&&upgradable&&clean'
+alias u²c='pkg up -y&&upgradable&&clean'
 alias snaprf='sudo snap refresh'
 alias snapi='sudo snap install'
 alias snaprm='sudo snap remove'
@@ -178,7 +178,7 @@ alias PWD='LANG=c < /dev/urandom tr -dc _A-Z-a-z-0-9|head -c$"16";echo;'
 # alias clc='ncal -b' ### scale=2
 
 ### speedtest   ###
-alias st='speedtest-go -u decimal-bytes --unix --no-upload' #  --list ->  Display a list of speedtest.net servers sorted by distance
+alias st='date&&speedtest-go -u decimal-bytes --unix' #  --list ->  Display a list of speedtest.net servers sorted by distance
 # alias spdtst='speedtest -v -P 8 -u MiB/s'
 
 ###    FUNCTIONS	###

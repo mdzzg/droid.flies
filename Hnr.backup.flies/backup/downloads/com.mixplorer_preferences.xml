@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="custom_key_last_path">/storage/emulated/0</string>
+    <string name="custom_key_TERMINAL_CMD">cd $PWD</string>
+    <string name="saved_customized">Gray</string>
+    <string name="code_editor">encoding=&#10;wrap=false&#10;fontsize=15&#10;line_numbers=true&#10;highlight=&#10;auto_indent=true&#10;editor_mode=0&#10;full_view_size=0&#10;chars_view=true&#10;fullscreen=false&#10;highlight_old=&#10;spell_check=false&#10;no_keyboard=false&#10;saved_offs=62f5ad50:d9&#10;auto_complete=false&#10;start_with_keyboard=true&#10;start_at_end=false&#10;tab_space=false&#10;show_whitespace=false</string>
+    <string name="custom_key_CHECK_ROOT_REM">1</string>
+    <string name="custom_key_TERMINAL_KEY">com.termux</string>
+    <string name="custom_key_PERM_VIEW_REM_KEY">1</string>
+    <int name="RADIO_DUP_OPTS" value="-759704180" />
+    <string name="custom_key_AGREE_PRIVACY">true</string>
+    <string name="custom_key_EXEC_CMD">termux -e cd $CWD</string>
+    <string name="custom_key_QUERY_PKG_LIST_REM_KEY">1</string>
+    <string name="custom_key_AUTO_TASKS">S3QmivNy2vF5N_Z4_D6fO7x3-H9_9NVOYxrLLKqaKP-9377uz8ePd_3-H-2Xx4df7---23_v_fp-e77_r7_Dx7v-l_7ihcB_76qd_3_v-b7bf-m_6X_v_cULgP_cULgP_S8=|</string>
+    <string name="custom_key_CHROMA">xxxxx</string>
+    <string name="custom_key_DUP_HASH">0</string>
+    <boolean name="allow_root" value="false" />
+    <int name="drawer_mode" value="0" />
+    <boolean name="remember_delete_option" value="true" />
+</map>
