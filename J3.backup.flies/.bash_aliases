@@ -52,7 +52,7 @@ alias sdiff='sdiff -s'
 
 ###	apt/snap	###
 alias list_pkg="pkg list-i 2>/dev/null | sed -n 's,/.*,,p'|nl|most"
-alias list_pkgs="pkg list-i 2>/dev/null | sed -n 's,/.*,,p'|egrep -nv '^(python|lib)'|nl"
+alias list_pkgs="pkg list-i 2>/dev/null | sed -n 's,/.*,,p' | grep -nEv '^lib' | nl"
 # alias list_apt="apt list --installed|awk -F '/' '/^/ {print $1}'|cut -f1|grep -v Listing...|nl|most"
 # alias list_apt="apt list --installed|cut -d/ -f1|grep -v Listing...|nl|most"
 alias list_full='compgen -c|sort -u|nl|most'
@@ -178,7 +178,7 @@ alias PWD='LANG=c < /dev/urandom tr -dc _A-Z-a-z-0-9|head -c$"16";echo;'
 # alias clc='ncal -b' ### scale=2
 
 ### speedtest   ###
-alias st='date&&speedtest-go -u decimal-bytes --unix' #  --list ->  Display a list of speedtest.net servers sorted by distance
+alias st='date&&speedtest-go -u binary-bytes --unix' #  --list ->  Display a list of speedtest.net servers sorted by distance
 # alias spdtst='speedtest -v -P 8 -u MiB/s'
 
 ###    FUNCTIONS	###

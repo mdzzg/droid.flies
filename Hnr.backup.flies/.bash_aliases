@@ -53,7 +53,7 @@ alias sdiff='sdiff -s'
 
 ###	apt/snap	###
 alias list_pkg="pkg list-i 2>/dev/null | sed -n 's,/.*,,p'|nl|most"
-alias list_pkgs="pkg list-i 2>/dev/null | sed -n 's,/.*,,p'|egrep -nv '^(python|lib)'|nl"
+alias list_pkgs="pkg list-i 2>/dev/null | sed -n 's,/.*,,p' | grep -nEv '^lib' | nl"
 # alias list_apt="apt list --installed|awk -F '/' '/^/ {print $1}'|cut -f1|grep -v Listing...|nl|most"
 # alias list_apt="apt list --installed|cut -d/ -f1|grep -v Listing...|nl|most"
 alias list_full='compgen -c|sort -u|nl|most'
