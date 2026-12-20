@@ -58,7 +58,7 @@ alias list_pkgs="pkg list-i 2>/dev/null | sed -n 's,/.*,,p' | grep -nEv '^lib' |
 alias list_full='compgen -c|sort -u|nl|most'
 alias list_descriptive='whatis `compgen -c`|sort -u|nl|most'
 alias clean='apt autoremove&&pkg cl'
-alias u²c='pkg up -y&&upgradable&&clean'
+alias u²c='date&&pkg up -y&&upgradable&&clean'
 alias snaprf='sudo snap refresh'
 alias snapi='sudo snap install'
 alias snaprm='sudo snap remove'
@@ -193,7 +193,7 @@ export -f upgrade
 # function that lists installed apt/dpkg packages
 list_dpkg(){
     # dpkg-query -W -f='${Package}\n' | less
-    dpkg -l|awk '/^ii/ {print $2}'|nl|most;
+    dpkg -l|awk '/^ii/ {print $2}'|grep -nEv '^lib'|nl|most;
 }
 export -f list_dpkg
 
